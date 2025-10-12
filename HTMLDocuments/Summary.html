@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard — Habit Tracker</title>
+</head>
+
+<body>
+  <header class="dashboard-header">
+    <h1>Habit Tracker Dashboard</h1>
+    <nav>
+      <ul>
+
+        <li><a href="#">Statistics</a></li>
+        <li><button id="logout-btn">Logout</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="dashboard-main">
+
+    <section class="overview">
+      <h2>Today's Progress</h2>
+      <div class="progress-summary">
+        <div class="summary-card">
+          <h3>Habits Completed</h3>
+          <p id="habits-completed"></p>
+      </div>
+    </section>
+
+    <section class="habit-list">
+      <h2>Your Habits</h2>
+      <ul id="habit-items">
+        <li class="habit-item">
+          <span>☀️ Morning Jog</span>
+          <button class="complete-btn">Mark Done</button>
+        </li>
+      </ul>
+    </section>
+
+    <aside class="dashboard-sidebar">
+      <h3>Quick Actions</h3>
+      <button id="add-habit-btn">+ Add New Habit</button>
+      <button id="view-stats-btn">View Stats</button>
+    </aside>
+
+  </main>
+
+  <footer class="dashboard-footer">
+    <p>© 2025 Habit Tracker — Stay consistent every day 💪</p>
+  </footer>
+
+  <script src="Scripts/summary.js"></script>
+</body>
+</html>
