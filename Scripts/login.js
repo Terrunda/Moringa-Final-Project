@@ -8,7 +8,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const username = document.getElementById("username").value.trim();
     const password = document.getElementById("password").value.trim();
 
-   
     const validUser = "admin";
     const validPass = "12345";
 
@@ -16,9 +15,8 @@ document.addEventListener("DOMContentLoaded", () => {
       message.style.color = "green";
       message.textContent = "Login successful! Redirecting...";
 
-  
       localStorage.setItem("habittracker.user", username);
-7
+
       setTimeout(() => {
         window.location.href = "MainPage.html";
       }, 1000);
