@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Daily Habit Tracker</title>
-    <link href="Stylesheeets\styles.css" rel="stylesheet">
+    <link href="Stylesheets/styles.css" rel="stylesheet">
 </head>
 
 <body>
@@ -12,29 +12,41 @@
         <h1>Habit Tracker</h1>
         <nav>
             <ul>
-                <li><a href="Test.html">New Page</a></li>
+                <li><a href="Summary.html">Dashboard</a></li>
             </ul>
         </nav>
     </header>
 
-    
     <main>
         <section class="section-test">
-            <p>Test</p>
+            <h2>Dashboard Overview</h2>
+            <div id="habit-stats">
+                <p>Total Habits: <span id="total-habits">0</span></p>
+                <p>Completed Today: <span id="completed-habits">0</span></p>
+            </div>
         </section>
 
         <article class="article-example">
-    
+            <h2>Your Habits</h2>
+            <ul id="habit-list">
+            </ul>
+
+            <form id="habit-form">
+                <input type="text" id="habit-input" placeholder="Enter a new habit..." required>
+                <button type="submit">Add Habit</button>
+            </form>
         </article>
 
         <aside>
-            <p>Aside</p>
+            <h3>Tips</h3>
+            <p>Stay consistent — even small progress counts!</p>
         </aside>
     </main>
 
     <footer>
-        <h4>© 2025 —  Terms of Service — Privacy Policy</h4>
+        <h4>© 2025 — Terms of Service — Privacy Policy</h4>
     </footer>
+
     <script src="script.js"></script>
 </body>
 
