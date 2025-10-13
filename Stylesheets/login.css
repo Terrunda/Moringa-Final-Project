@@ -1,22 +1,13 @@
-/* ========== RESET ========== */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-/* ========== BODY ========== */
 body {
   font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
   background-color: #fafafa;
   color: #1e1e24;
   display: flex;
   flex-direction: column;
-  min-height: 100vh; /* full viewport height */
+  min-height: 100vh;
   line-height: 1.5;
 }
 
-/* ========== HEADER ========== */
 header h1 {
   font-size: 28px;
   font-weight: 600;
@@ -25,16 +16,15 @@ header h1 {
   margin-bottom: 30px;
 }
 
-/* ========== MAIN ========== */
+
 main {
-  flex: 1; /* fills the space between header and footer */
+  flex: 1; 
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 24px;
 }
 
-/* ========== LOGIN CONTAINER ========== */
 .login-container {
   background-color: #fff;
   border: 1px solid #e5e5e5;
@@ -46,7 +36,7 @@ main {
   text-align: center;
 }
 
-/* ========== FORM ========== */
+
 form {
   display: flex;
   flex-direction: column;
@@ -80,7 +70,7 @@ form {
   outline: none;
 }
 
-/* ========== BUTTON ========== */
+
 button[type="submit"] {
   padding: 12px;
   font-size: 16px;
@@ -97,7 +87,6 @@ button[type="submit"]:hover {
   background-color: #000;
 }
 
-/* ========== LINKS ========== */
 .links {
   margin-top: 15px;
   font-size: 14px;
@@ -112,14 +101,13 @@ button[type="submit"]:hover {
   text-decoration: underline;
 }
 
-/* ========== MESSAGE ========== */
 #login-message {
   margin-top: 10px;
   font-size: 14px;
   color: #007bff;
 }
 
-/* ========== FOOTER ========== */
+
 footer {
   text-align: center;
   font-size: 16px;
@@ -127,21 +115,6 @@ footer {
   border-top: 2px solid #e5e5e5;
   background: #1e1e24;
   color: #fff8f0;
-  margin-top: auto; /* pushes footer to bottom */
+  margin-top: auto; 
 }
 
-/* ========== RESPONSIVE ========== */
-@media (max-width: 480px) {
-  header h1 {
-    font-size: 24px;
-  }
-
-  .login-container {
-    padding: 30px 24px;
-  }
-
-  footer {
-    font-size: 14px;
-    padding: 20px 0;
-  }
-}
