@@ -19,6 +19,9 @@ Inspired by professional productivity UI kits and dashboards:
 - **Dashboard overview** — see total habits and completed progress in real time.  
 - **Add and track habits** — easily create and monitor your daily routines.  
 
+
+## Static page:
+- [Static Habit Tracker Page](https://terrunda.github.io/Moringa-Final-Project/)
 ## Copyright 
 **&copy; 2025 Terrence Gift<br>**
 **All Rights Reserved.**<br>
