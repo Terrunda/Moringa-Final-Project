@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (!currentUser) {
     alert("You are not logged in. Redirecting...");
-    window.location.href = "../HTML-Documents/Signup.html";
+    window.location.href = "../HTMLDocuments/Signup.html";
     return;
   }
 
@@ -64,14 +64,14 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   addHabitBtn.addEventListener("click", () => {
-    window.location.href = "../HTML-Documents/MainPage.html";
+    window.location.href = "../HTMLDocuments/MainPage.html";
   });
 
 
   logoutBtn.addEventListener("click", () => {
     if (confirm("Do you want to log out?")) {
       localStorage.removeItem("habittracker.user");
-      window.location.href = "../HTML-Documents/Signup.html";
+      window.location.href = "../HTMLDocuments/Signup.html";
     }
   });
 

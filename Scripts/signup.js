@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     
       setTimeout(() => {
-        window.location.href = "../HTML-Documents/MainPage.html"; 
+        window.location.href = "../HTMLDocuments/MainPage.html"; 
       }, 1000);
     } else {
       message.style.color = "red";
