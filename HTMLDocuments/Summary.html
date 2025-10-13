@@ -11,7 +11,7 @@
     <h1>Habit Tracker Dashboard</h1>
     <nav>
       <ul>
-
+        <li><a href="../HTMLDocuments/MainPage.html">Main Page</a></li>
         <li><a href="#">Statistics</a></li>
         <li><button id="logout-btn">Logout</button></li>
       </ul>
@@ -25,19 +25,19 @@
       <div class="progress-summary">
         <div class="summary-card">
           <h3>Habits Completed</h3>
-          <p id="habits-completed"></p>
+          <p id="habits-completed">0</p>
+        </div>
+        <div class="summary-card">
+          <h3>Total Habits</h3>
+          <p id="total-habits">0</p>
+        </div>
       </div>
     </section>
 
-    <section class="habit-list">
+    <article class="habit-list">
       <h2>Your Habits</h2>
-      <ul id="habit-items">
-        <li class="habit-item">
-          <span>☀️ Morning Jog</span>
-          <button class="complete-btn">Mark Done</button>
-        </li>
-      </ul>
-    </section>
+      <ul id="habit-items"></ul>
+    </article>
 
     <aside class="dashboard-sidebar">
       <h3>Quick Actions</h3>
@@ -50,6 +50,7 @@
   <footer>
     <h4>&copy; 2025 Daily Habit Tracker. All rights reserved.</h4>
   </footer>
-  <script src="scripts/summary.js"></script>
+
+  <script src="../Scripts/summary.js"></script>
 </body>
 </html>
