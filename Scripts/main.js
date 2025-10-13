@@ -106,7 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   logoutBtn.addEventListener("click", () => {
     localStorage.removeItem("habittracker.user");
-    window.location.href = "LoginPage.html";
+    window.location.href = "index.html";
   });
 
 
