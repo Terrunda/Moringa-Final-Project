@@ -1,28 +1,15 @@
-document.addEventListener("DOMContentLoaded", () => {
-  const form = document.getElementById("login-form");
-  const message = document.getElementById("login-message");
+document.getElementById("login-form").addEventListener("submit", function (event) {
+  event.preventDefault();
 
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
+  const username = document.getElementById("username").value.trim();
+  const password = document.getElementById("password").value.trim();
 
-    const username = document.getElementById("username").value.trim();
-    const password = document.getElementById("password").value.trim();
+  if (username === "admin" && password === "1234") {
+    localStorage.setItem("habittracker.user", username);
 
-    const validUser = "admin";
-    const validPass = "12345";
-
-    if (username === validUser && password === validPass) {
-      message.style.color = "green";
-      message.textContent = "Login successful! Redirecting...";
-
-      localStorage.setItem("habittracker.user", username);
-
-      setTimeout(() => {
-        window.location.href = "MainPage.html";
-      }, 1000);
-    } else {
-      message.style.color = "red";
-      message.textContent = "Invalid username or password.";
-    }
-  });
+    window.location.href = "HTMLDocuments/MainPage.html";
+  } else {
+    document.getElementById("login-message").textContent =
+      "Invalid username or password.";
+  }
 });

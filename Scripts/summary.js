@@ -9,9 +9,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (!currentUser) {
     alert("You are not logged in. Redirecting...");
-    window.location.href = "../HTMLDocuments/Signup.html";
+    window.location.href = "index.html";
     return;
   }
+
 
   let habits = JSON.parse(localStorage.getItem(`habittracker.${currentUser}.habits`)) || [];
 
@@ -24,10 +25,16 @@ document.addEventListener("DOMContentLoaded", () => {
     this.completed = !this.completed;
   };
 
-  habits = habits.map(h => Object.assign(new Habit(h.name), h));
+  habits = habits.map(h => Object.assign(new Habit(h.name, h.completed)));
 
   function renderDashboard() {
     habitsList.innerHTML = "";
+
+    if (habits.length === 0) {
+      const emptyMsg = document.createElement("p");
+      emptyMsg.textContent = "No habits added yet. Add a new one below!";
+      habitsList.appendChild(emptyMsg);
+    }
 
     habits.forEach((habit, index) => {
       const li = document.createElement("li");
@@ -53,7 +60,6 @@ document.addEventListener("DOMContentLoaded", () => {
     updateStats();
   }
 
-
   function updateStats() {
     totalHabits.textContent = habits.length;
     habitsCompleted.textContent = habits.filter(h => h.completed).length;
@@ -64,14 +70,20 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   addHabitBtn.addEventListener("click", () => {
-    window.location.href = "../HTMLDocuments/MainPage.html";
+    const habitName = prompt("Enter a new habit name:");
+    if (habitName && habitName.trim() !== "") {
+      const newHabit = new Habit(habitName.trim());
+      habits.push(newHabit);
+      saveHabits();
+      renderDashboard();
+    }
   });
 
 
   logoutBtn.addEventListener("click", () => {
     if (confirm("Do you want to log out?")) {
       localStorage.removeItem("habittracker.user");
-      window.location.href = "../HTMLDocuments/Signup.html";
+      window.location.href = "../index.html";
     }
   });
 

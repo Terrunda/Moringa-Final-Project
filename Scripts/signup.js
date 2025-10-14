@@ -2,7 +2,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("signup-form");
   const message = document.getElementById("signup-message");
 
-
   form.addEventListener("submit", (e) => {
     e.preventDefault();
 
@@ -15,23 +14,14 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    const validUser = "admin";
-    const validPass = "12345";
+    localStorage.setItem("habittracker.user", username);
+    localStorage.setItem("habittracker.password", password);
 
+    message.style.color = "green";
+    message.textContent = "Signup successful! Redirecting...";
 
-    if (username === validUser && password === validPass) {
-      message.style.color = "green";
-      message.textContent = "Signup successful! Redirecting...";
-
-      localStorage.setItem("habittracker.user", username);
-
-    
-      setTimeout(() => {
-        window.location.href = "../HTMLDocuments/MainPage.html"; 
-      }, 1000);
-    } else {
-      message.style.color = "red";
-      message.textContent = "Invalid username or password.";
-    }
+    setTimeout(() => {
+      window.location.href = "MainPage.html";
+    }, 1200);
   });
 });
