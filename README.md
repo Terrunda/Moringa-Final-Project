@@ -4,9 +4,9 @@ Daily Habit Tracker is aA **simple web app** for building and maintaining positi
 Built using **HTML**, **CSS**, and **JavaScript**, the Habit Tracker lets users sign up, log in, and manage their daily goals.
 
 ## Use instructions:
-when the project is initiated, use the credentials:<br>
-**Username: username**<br>
-**Password: 1234**
+> When the project is initiated, use the credentials:<br>
+> **Username: username**<br>
+> **Password: 1234**
 
 ## Design Language
 Inspired by professional productivity UI kits and dashboards:
